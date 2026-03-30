@@ -154,41 +154,9 @@ chat/socket/
 
 ## 📱 Demo Video
 
-### Option 1: Upload to YouTube (Recommended)
+[![SkyChat Demo](https://img.youtube.com/vi/AVVwuyVG7D8/0.jpg)](https://www.youtube.com/watch?v=AVVwuyVG7D8)
 
-For the best viewing experience on GitHub, upload your video to YouTube and embed it:
-
-```markdown
-[![SkyChat Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
-```
-
-### Option 2: Convert to GIF
-
-Convert your video to a GIF and host it on a service like Giphy or Imgur:
-
-```markdown
-![SkyChat Demo](https://i.imgur.com/YOUR_GIF_ID.gif)
-```
-
-### Option 3: Use GitHub Releases (For Repository Videos)
-
-1. Create a new GitHub Release
-2. Upload your video as a release asset
-3. Reference it in your README:
-
-```markdown
-[![Watch the demo](https://img.shields.io/badge/Video-Demo-brightgreen)](https://github.com/USERNAME/REPO/releases/download/v1.0/chat.mp4)
-```
-
-### Current Demo
-
-The demo video `chat.mp4` is included in this repository. To view it:
-
-1. Clone this repository
-2. Navigate to the project directory
-3. Open `chat.mp4` in your video player
-
-**Direct Video File:** [chat.mp4](chat.mp4) (requires download to view)
+_Click the thumbnail above to watch the full demonstration on YouTube_
 
 ## 🤝 Contributing
 
@@ -214,4 +182,3 @@ This project is licensed under the ISC License - see the package.json file for d
 **Happy Chatting! 🚀✨**
 
 Made with ❤️ and lots of ☕
-
