@@ -5,6 +5,7 @@ A beautiful, feature-rich real-time chat application built with Node.js, Express
 ## 🚀 Features
 
 ### Core Functionality
+
 - **Real-time Messaging**: Instant message delivery using Socket.io
 - **Room-based Chat**: Users can join different chat rooms
 - **User Management**: Online/offline status tracking
@@ -12,6 +13,7 @@ A beautiful, feature-rich real-time chat application built with Node.js, Express
 - **Typing Indicators**: See when other users are typing
 
 ### User Experience
+
 - **Beautiful Space-themed UI**: Stunning animated background with stars and meteors
 - **Responsive Design**: Works seamlessly on desktop and mobile devices
 - **Real-time User List**: See who's currently online in your room
@@ -20,6 +22,7 @@ A beautiful, feature-rich real-time chat application built with Node.js, Express
 ## 🛠️ Technology Stack
 
 ### Backend
+
 - **Node.js** - JavaScript runtime
 - **Express.js** - Web framework
 - **Socket.io** - Real-time communication
@@ -27,6 +30,7 @@ A beautiful, feature-rich real-time chat application built with Node.js, Express
 - **Mongoose** - MongoDB object modeling
 
 ### Frontend
+
 - **HTML5/CSS3** - Modern web standards
 - **JavaScript (ES6+)** - Client-side functionality
 - **Font Awesome** - Icon library
@@ -41,12 +45,14 @@ A beautiful, feature-rich real-time chat application built with Node.js, Express
 ## 🚀 Installation & Setup
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd chat/socket
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
@@ -54,11 +60,13 @@ A beautiful, feature-rich real-time chat application built with Node.js, Express
 3. **Environment Setup**
    - Create a `.env` file in the root directory
    - Add your MongoDB connection string:
+
    ```
    MONGODB_URI=mongodb://localhost:27017/skychat
    ```
 
 4. **Start the application**
+
    ```bash
    npm start
    ```
@@ -94,11 +102,13 @@ chat/socket/
 ## 💾 API Endpoints
 
 ### User Management
+
 - `POST /go-to-room` - Join or create a user in a room
 - `GET /all-messages-for-room?room=<roomName>` - Get all messages for a room
 - `POST /add-message` - Add a new message to the database
 
 ### Socket.io Events
+
 - `joinRoom` - Join a chat room
 - `chatMessage` - Send a chat message
 - `typing` - Broadcast typing status
@@ -131,10 +141,12 @@ chat/socket/
 ## 🔧 Development
 
 ### Available Scripts
+
 - `npm start` - Start the development server with file watching
 - `npm test` - Run Jest tests (if configured)
 
 ### Key Files to Modify
+
 - `back/index.js` - Server logic and Socket.io events
 - `public/js/chat.js` - Client-side chat functionality
 - `public/css/style.css` - Styling and animations
@@ -142,13 +154,41 @@ chat/socket/
 
 ## 📱 Demo Video
 
-Check out this demo video to see SkyChat in action:
+### Option 1: Upload to YouTube (Recommended)
 
-[![Watch the demo video](chat.mp4)](chat.mp4)
+For the best viewing experience on GitHub, upload your video to YouTube and embed it:
 
-*Click the image above or the link below to watch the full demonstration*
+```markdown
+[![SkyChat Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+```
 
-**Direct Video Link:** `chat.mp4`
+### Option 2: Convert to GIF
+
+Convert your video to a GIF and host it on a service like Giphy or Imgur:
+
+```markdown
+![SkyChat Demo](https://i.imgur.com/YOUR_GIF_ID.gif)
+```
+
+### Option 3: Use GitHub Releases (For Repository Videos)
+
+1. Create a new GitHub Release
+2. Upload your video as a release asset
+3. Reference it in your README:
+
+```markdown
+[![Watch the demo](https://img.shields.io/badge/Video-Demo-brightgreen)](https://github.com/USERNAME/REPO/releases/download/v1.0/chat.mp4)
+```
+
+### Current Demo
+
+The demo video `chat.mp4` is included in this repository. To view it:
+
+1. Clone this repository
+2. Navigate to the project directory
+3. Open `chat.mp4` in your video player
+
+**Direct Video File:** [chat.mp4](chat.mp4) (requires download to view)
 
 ## 🤝 Contributing
 
@@ -174,3 +214,4 @@ This project is licensed under the ISC License - see the package.json file for d
 **Happy Chatting! 🚀✨**
 
 Made with ❤️ and lots of ☕
+
